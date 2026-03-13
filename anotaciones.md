@@ -1,0 +1,3 @@
+- Verde claro → PTT  
+- Azul claro → Audio  
+- Azul → GND

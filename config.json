@@ -1,0 +1,13 @@
+{
+  "port": "/dev/ttyUSB0",
+  "baud": 115200,
+  "sr": 44100,
+  "block": 1024,
+  "rms_start": 0.6,
+  "rms_stop": 0.3,
+  "hang_ms": 500,
+  "max_rec_s": 18,
+  "cooldown_s": 2,
+  "ptt_pre_ms": 200,
+  "ptt_post_ms": 200
+}
