@@ -1,0 +1,16 @@
+{
+  "port": "/dev/ttyUSB0",
+  "baud": 115200,
+  "input_device": null,
+  "output_device": null,
+  "block": 1024,
+  "max_rec_s": 18,
+  "hang_ms": 500,
+  "rms_start": 0.06,
+  "rms_stop": 0.03,
+  "cooldown_s": 3,
+  "ptt_pre_ms": 200,
+  "ptt_post_ms": 250,
+  "lockout_after_tx_ms": 1200,
+  "wav_path": "tmp/rec.wav"
+}
