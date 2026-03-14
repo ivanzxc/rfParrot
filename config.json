@@ -1,13 +1,25 @@
+
+
 {
   "port": "/dev/ttyUSB0",
   "baud": 115200,
-  "sr": 44100,
+  "input_device": null,
+  "output_device": null,
   "block": 1024,
-  "rms_start": 0.6,
-  "rms_stop": 0.3,
+  "max_rec_s": 10,
   "hang_ms": 500,
-  "max_rec_s": 18,
-  "cooldown_s": 2,
+  "rms_start": 0.4,
+  "rms_stop": 0.2,
+  "cooldown_s": 3,
   "ptt_pre_ms": 200,
-  "ptt_post_ms": 200
+  "ptt_post_ms": 250,
+  "lockout_after_tx_ms": 1200,
+  "wav_path": "tmp/rec.wav",
+
+  "morse": true,
+  "morse_message": "madre",
+  "morse_every": "2m",
+  "morse_tone_hz": 1000,
+  "morse_wpm": 22,
+  "morse_wav_path": "tmp/morse.wav"
 }
