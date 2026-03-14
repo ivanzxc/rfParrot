@@ -1,5 +1,4 @@
 venv/
 tmp/
-tmp/rec.wav
-rec.wav
 config.json
+rec.wav
